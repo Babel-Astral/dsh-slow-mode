@@ -39,10 +39,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chiyuhan59-debug/dsh-slow-mode.git"
+    "url": "git+https://github.com/Babel-Astral/dsh-slow-mode.git"
   },
-  "homepage": "https://github.com/chiyuhan59-debug/dsh-slow-mode#readme",
-  "bugs": "https://github.com/chiyuhan59-debug/dsh-slow-mode/issues",
+  "homepage": "https://github.com/Babel-Astral/dsh-slow-mode#readme",
+  "bugs": "https://github.com/Babel-Astral/dsh-slow-mode/issues",
   "keywords": [
     "dsh",
     "dsh-plugin",
