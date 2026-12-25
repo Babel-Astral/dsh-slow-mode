@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Slow mode",
+    "description": "Raise every LLM route's idle and request timeout to the maximum so a slow gateway finishes instead of being cut off mid-answer."
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Slow mode">
+  <rect width="64" height="64" rx="14" fill="#1f2937"/>
+  <!-- 沙漏外框 -->
+  <path d="M20 12h24M20 52h24" stroke="#9ca3af" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 12v6c0 5 5 9 10 14-5 5-10 9-10 14v6" fill="none" stroke="#9ca3af" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42 12v6c0 5-5 9-10 14 5 5 10 9 10 14v6" fill="none" stroke="#9ca3af" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 上部余沙 -->
+  <path d="M26 16h12c0 4-4 7-6 9-2-2-6-5-6-9Z" fill="#fbbf24"/>
+  <!-- 下部积沙 -->
+  <path d="M25 48c0-4 5-7 7-9 2 2 7 5 7 9H25Z" fill="#fbbf24"/>
+  <!-- 缓慢下落的沙粒 -->
+  <circle cx="32" cy="30" r="1.6" fill="#fbbf24"/>
+  <circle cx="32" cy="36" r="1.6" fill="#fbbf24" opacity="0.75"/>
+</svg>

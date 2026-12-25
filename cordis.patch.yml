@@ -1,0 +1,6 @@
+# dsh-slow-mode bundle patch: inserts the host plugin row into the profile.
+# The switch itself is rendered by the Settings page from this plugin's
+# volatile Config field, so no client half is needed.
+- insert:
+    - id: slow-mode
+      name: 'dsh-slow-mode'

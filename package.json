@@ -1,0 +1,55 @@
+{
+  "name": "dsh-slow-mode",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Slow mode for DeepSeek Harness: one switch that raises every LLM route's stream-idle and request timeout to the maximum so a slow gateway finishes instead of being cut off mid-answer.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "runtime": ">=0.2.0-rc.1 <0.3.0-0"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyuhan59-debug/dsh-slow-mode.git"
+  },
+  "homepage": "https://github.com/chiyuhan59-debug/dsh-slow-mode#readme",
+  "bugs": "https://github.com/chiyuhan59-debug/dsh-slow-mode/issues",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "timeout",
+    "slow",
+    "llm"
+  ],
+  "license": "MIT"
+}
